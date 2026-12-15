@@ -13,8 +13,7 @@
 Kantai3D は、艦隊これくしょん（Kancolle - Kantai Collection）のサードパーティ製 MOD です。秘書艦にリアルな透視投影 3D 効果とインタラクティブな揺れ物理効果を追加します。
 
 ### 1. 透視投影 3D 効果 (v5.0 で大幅強化)：
-![ezgif-5-acf95d0da0e8](https://user-images.githubusercontent.com/11514317/144702625-fcf94f94-adc7-4741-b098-976cf757c556.gif)  
-![ezgif-5-651e1f9db9ac](https://user-images.githubusercontent.com/11514317/144702627-36642582-4b92-4af7-8c58-613d7acca56e.gif)
+<img width="400" height="300" alt="Adobe Express - 2026-12-16 01-57-01" src="https://github.com/user-attachments/assets/186177f3-5d1f-4040-b27c-4f5ec1e2ec92" />
 
 これは Live2D ではありません。**16-bit 精度の深度マップ**を用いたカスタム視差遮蔽マッピング（Parallax Occlusion Mapping, POM）シェーダーにより、3D 光線の遮蔽をシミュレートしています。
 
@@ -24,9 +23,6 @@ Kantai3D は、艦隊これくしょん（Kancolle - Kantai Collection）のサ�
 - **モバイルでも快適な高速レンダリング**：4x4 空き領域スキップと、カーソルワープやジャイロ中断を防ぐスムージング制御により、モバイル環境でも 60 FPS 以上で動作します。
 
 ### 2. インタラクティブ揺れ物理 (v5.0 で強化)：
-![ezgif-7-39734d119569](https://user-images.githubusercontent.com/11514317/134775124-3ceb0bc6-a425-47c9-8219-5fb181767ade.gif)  
-![ezgif-5-7d7de6bb4a51](https://user-images.githubusercontent.com/11514317/144702132-9954f9ad-f43a-41f3-8db9-6eceda3ca156.gif)
-
 v5.0 ではカメラの傾きや呼吸モーションに加えて、**カーソルがかすめた際の物理衝突**や**クリック＆ドラッグによる弾性引っ張り**に対応し、静止時の自動スリープも備えています。
 
 ### 3. ゲーム内 UI トグル (v5.0 で更新)：

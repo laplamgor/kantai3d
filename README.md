@@ -15,8 +15,7 @@ Kantai3D is a third-party mod for Kancolle - Kantai Collection. It brings true P
 
 
 ### 1. Perspective 3D effect (Upgraded in v5.0):
-![ezgif-5-acf95d0da0e8](https://user-images.githubusercontent.com/11514317/144702625-fcf94f94-adc7-4741-b098-976cf757c556.gif)
-![ezgif-5-651e1f9db9ac](https://user-images.githubusercontent.com/11514317/144702627-36642582-4b92-4af7-8c58-613d7acca56e.gif)
+<img width="400" height="300" alt="Adobe Express - 2026-12-16 01-57-01" src="https://github.com/user-attachments/assets/186177f3-5d1f-4040-b27c-4f5ec1e2ec92" />
 
 It is NOT Live2D. It uses a custom Parallax Occlusion Mapping (POM) shader with **16-bit depth precision** to simulate 3D light ray occlusion.
 
@@ -26,14 +25,9 @@ In **v5.0**:
 - **Fast Mobile-Friendly Performance**: Uses 4x4 empty-space skipping and smoothed mouse/gyroscope tracking (with discontinuity guards against cursor teleports or sensor pauses) for 60+ FPS rendering even on mobile devices.
 
 ### 2. Interactive Jiggle Physics (Enhanced in v5.0):
-
-![ezgif-7-39734d119569](https://user-images.githubusercontent.com/11514317/134775124-3ceb0bc6-a425-47c9-8219-5fb181767ade.gif)
-![ezgif-5-7d7de6bb4a51](https://user-images.githubusercontent.com/11514317/144702132-9954f9ad-f43a-41f3-8db9-6eceda3ca156.gif)
-
 Since v5.0, jiggle physics reacts not only to camera tilt and ship breathing motion, but also to **cursor brush-past collisions** and **click-and-drag elastic pulls**, with rest-anchor stability and automatic idle sleep when stationary.
 
 ### 3. In-game UI Toggles (Updated in v5.0):
-
 ![download](https://user-images.githubusercontent.com/11514317/166011636-9b9a93cc-5786-4983-91a1-963da70ce514.png)
 
 In the in-game Options panel, you can toggle:

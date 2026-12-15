@@ -13,8 +13,7 @@
 Kantai3D 是艦隊收藏 (Kancolle - Kantai Collection) 的第三方模組 (MOD)。它為秘書艦帶來真實的透視 3D 視覺效果及互動式物理動態效果。
 
 ### 1. 透視 3D 效果 (v5.0 全面升級)：
-![ezgif-5-acf95d0da0e8](https://user-images.githubusercontent.com/11514317/144702625-fcf94f94-adc7-4741-b098-976cf757c556.gif)  
-![ezgif-5-651e1f9db9ac](https://user-images.githubusercontent.com/11514317/144702627-36642582-4b92-4af7-8c58-613d7acca56e.gif)
+<img width="400" height="300" alt="Adobe Express - 2026-12-16 01-57-01" src="https://github.com/user-attachments/assets/186177f3-5d1f-4040-b27c-4f5ec1e2ec92" />
 
 本模組並非使用 Live2D 技術。它採用自定義視差遮蔽映射 (Parallax Occlusion Mapping, POM) 著色器，結合 **16-bit 高精度深度圖** 模擬 3D 光線遮擋效果。
 
@@ -24,9 +23,6 @@ Kantai3D 是艦隊收藏 (Kancolle - Kantai Collection) 的第三方模組 (MOD)
 - **流暢低耗效能**：透過 4x4 空白區域跳過優化及鼠標／陀螺儀平滑防跳變保護，即使在手機裝置上也能流暢運行。
 
 ### 2. 互動式物理效果 (v5.0 強化)：
-![ezgif-7-39734d119569](https://user-images.githubusercontent.com/11514317/134775124-3ceb0bc6-a425-47c9-8219-5fb181767ade.gif)  
-![ezgif-5-7d7de6bb4a51](https://user-images.githubusercontent.com/11514317/144702132-9954f9ad-f43a-41f3-8db9-6eceda3ca156.gif)
-
 自 v5.0 起，物理效果除了跟隨視角傾斜與呼吸動畫晃動外，還支援 **鼠標／觸控劃過碰撞** 及 **點擊拖曳彈性拉扯**，並在靜止後自動休眠以節省資源。
 
 ### 3. 遊戲內切換介面 (v5.0 更新)：
